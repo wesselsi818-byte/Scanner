@@ -1,0 +1,6 @@
+Flask
+pillow
+pytesseract
+openpyxl
+pdf2image
+gunicorn
